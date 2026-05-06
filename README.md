@@ -30,7 +30,7 @@ The core of our work focuses on compressing the KV Cache of Large Language Model
 ## 🛠 Installation (Coming Soon)
 ```bash
 # Clone the repository
-git clone [https://github.com/](https://github.com/)[Your-Username]/turboquant-rocm
+git clone https://github.com/rafi145/TurboQuant-ROCm.git
 cd turboquant-rocm
 
 # Install dependencies
